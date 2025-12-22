@@ -4,15 +4,19 @@ import { Button } from "@/app/components/ui/button";
 export function Hero() {
   return (
     <section className="container mx-auto px-4 py-16">
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        {/* Text */}
-        <div className="space-y-6">
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight">
-            Giving <span className="text-orange-500">Hope</span>, <br />
-            Creating Impact
-          </h1>
 
-          <p className="text-muted-foreground max-w-lg">
+      {/* TEXT BLOCK */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start max-w-5xl">
+        
+        {/* Heading */}
+        <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+          Giving <span className="text-orange-500">Hope</span>, <br />
+          Creating Impact
+        </h1>
+
+        {/* Description + CTA */}
+        <div className="space-y-6">
+          <p className="text-muted-foreground">
             Be a part of something great. We are utterly dedicated to giving hope
             to those in need, creating a lasting impact for them.
           </p>
@@ -26,21 +30,21 @@ export function Hero() {
             </Button>
           </div>
         </div>
-
-        {/* Image */}
-        <div className="relative w-full h-[300px] md:h-[420px] rounded-2xl overflow-hidden">
-          <Image
-            src="/kabah.png"
-            alt="Children smiling together"
-            fill
-            className="object-cover"
-            priority
-          />
-        </div>
       </div>
 
-      {/* Stats */}
-      <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      {/* IMAGE BELOW TEXT */}
+      <div className="relative mt-14 w-full h-[320px] md:h-[480px] rounded-2xl overflow-hidden">
+        <Image
+          src="/kabah.png"
+          alt="Children smiling together"
+          fill
+          className="object-cover"
+          priority
+        />
+      </div>
+
+      {/* STATS */}
+      <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
         <Stat value="£1k+" label="Fund Raised" />
         <Stat value="50+" label="Dedicated Volunteers" />
         <Stat value="100%" label="Delivered Donations" />
